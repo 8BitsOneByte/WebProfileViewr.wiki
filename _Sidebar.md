@@ -6,8 +6,6 @@
 - [[Settings]]
 - [[Understanding the Results|Understanding-Results]]
 - [[Troubleshooting]]
-- [[简体中文快速开始]]
-
 ---
 
 - [Download](https://modrinth.com/mod/webprofileviewer)

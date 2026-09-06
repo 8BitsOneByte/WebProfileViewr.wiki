@@ -4,8 +4,6 @@ WebProfileViewer is a client-side Fabric mod that shows Hypixel Bed Wars player 
 
 **New here? Start with the [[Quick Start|Quick-Start]] guide.**
 
-中文用户可以阅读：[[简体中文快速开始]]
-
 ## Download
 
 Download WebProfileViewer from its official [Modrinth page](https://modrinth.com/mod/webprofileviewer). Choose the file that exactly matches your Minecraft version.
